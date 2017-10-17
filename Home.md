@@ -1,4 +1,4 @@
-# sElFmoCk
+# sElFmoCk - Introduction.
 
 
 Welcome to the **sElFmoCk** wiki page! This is where you can find information on how to install and use this memey selfbot.
