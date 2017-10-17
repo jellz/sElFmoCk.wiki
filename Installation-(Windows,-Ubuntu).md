@@ -5,7 +5,7 @@ Installing **sElFmoCk** is pretty straightforward. Unfortunately, I've only ever
 
 ## Windows
 
-## Requirements
+### Requirements
 - [Node.js v8 or newer.](https://nodejs.org)  
 - [Git/Git Bash](https://git-scm.com/)
 - Administrator privileges (optional).
@@ -30,7 +30,7 @@ First of all, make sure you have Node.js 8 or newer, and Git. Then just follow t
 
 ## Ubuntu
 
-## Requirements
+### Requirements
 - [Node.js v8 or newer.](https://nodejs.org)  
 - [Git/Git Bash](https://git-scm.com/)
 - Sudo privileges (optional).
