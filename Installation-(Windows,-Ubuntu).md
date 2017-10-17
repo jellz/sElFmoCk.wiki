@@ -10,7 +10,6 @@ Installing **sElFmoCk** is pretty straightforward. Unfortunately, I've only ever
 - [Git/Git Bash](https://git-scm.com/)
 - Administrator privileges (optional).
 
-First of all, make sure you have Node.js 8 or newer, and Git. Then just follow these steps:
 1. Make a new folder called anything you want, for example: **Mockbot**.
 2. Open a command line in that folder (either CD to the directory or Shift+click in the file explorer).
 3. Run the command `git clone https://github.com/jellz/sElFmoCk/`.
@@ -36,7 +35,6 @@ First of all, make sure you have Node.js 8 or newer, and Git. Then just follow t
 - Sudo privileges (optional).
 - SSH & FTP access (FTP is optional).
 
-First of all, make sure you have Node.js 8 or newer, and Git. Then just follow these steps:
 1. Through SSH or FTP, make a new folder called anything you want, for example: **Mockbot**.
 2. Navigate to that folder through the command line (SSH).
 3. Run the command `git clone https://github.com/jellz/sElFmoCk/`.
